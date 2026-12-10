@@ -124,7 +124,7 @@ docker exec boinc boinccmd --help
 * The option `allow_remote_gui_rpc` will be set to `1`, allowing all hosts to connect to the GUI RPC.
 * GPUs are usable with `--gpus`, `--privileged` (not recommended) or `--device /dev/dri:/dev/dri` depending on GPU model.
 * Docker can restrict CPU load with `--cpus`, which is most likely preferable to using `CPU_USAGE_LIMIT`.
-* The above examples do work with WSL2 and NVidia GPU.
+* The above examples might **not** work with WSL2 and NVidia GPU, see #66.
 * Port 31416 should **not** be publicly available, no matter whether `GUI_RPC_AUTH` is set.
 
 
