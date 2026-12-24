@@ -1,4 +1,4 @@
-FROM debian:stable-20261123-slim AS install
+FROM debian:stable-20261218-slim AS install
 RUN set -eux; \
     export DEBIAN_FRONTEND=noninteractive; \
     apt update; \
